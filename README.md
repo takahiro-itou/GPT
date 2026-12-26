@@ -16,6 +16,8 @@
 |  2 | GPT (予約) | Other  |         411,648 |         444,415 |      32,768 |     16 MiB | *           | 4E1D974E-E86C-4B6B-B548-7000A4C7DB32 |
 |  3 | GPT        | Ext4   |         444,416 |       8,833,023 |   8,388,608 |      4 GiB | LINUXBOOT   | 10A6EAD0-76F9-01DC-6875-52887C3BEE00 |
 |  4 | GPT        | Ext4   |       8,833,024 |     176,605,183 | 167,772,160 |     80 GiB | LINUXROOT   | 0000AFAF-8200-1146-F9FE-DE015E5F0100 |
+|  5 | GPT (Data) | NTFS   |     176,605,184 |     179,062,783 |   2,457,600 |  1,200 MiB | *           | DFCFC910-5307-01DD-88A4-E4EF83A9EE00 |
+|  6 | GPT (Data) | NTFS   |     180,137,984 |     717,008,895 | 536,870,912 |    256 GiB | WINDOWS     | 9ABFB990-770A-01DC-C8D8-484D853BEE00 |
 
 パーティション Type ID:
 
@@ -24,6 +26,7 @@
 | C12A7328-F81F-11D2-BA4B-00A0C93EC93B | GPT (EFI)  | FAT32  | 1         |
 | E3C9E316-0B5C-4DB8-817D-F92DF00215AE | GPT (予約) | Other  | 2         |
 | 0FC63DAF-8483-4772-8E79-3D69D8477DE4 | GPT        | Ext4   | 3,4       |
+| EBD0A0A2-B9E5-4433-87C0-68B6B72699C7 | GPT (Data) | NTFS   | 5,6       |
 
 ##  ディスク 2 (HDD 6 TB)
 
